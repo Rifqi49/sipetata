@@ -24,7 +24,7 @@
 
     {{-- Search & Filter --}}
     <div class="absolute top-4 left-1/2 -translate-x-1/2 z-[1000] w-11/12 max-w-md bg-white rounded-lg shadow-lg p-3 space-y-2">
-        <input type="text" id="searchInput" placeholder="Cari wisata..."
+        <input type="text" id="searchInput" placeholder="Cari destinasi, hotel, kuliner...""
                class="w-full border border-gray-300 rounded px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500">
         <select id="filterKategori"
                 class="w-full border border-gray-300 rounded px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500">

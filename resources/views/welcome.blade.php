@@ -26,7 +26,7 @@
     <section class="bg-gradient-to-br from-emerald-600 to-emerald-800 text-white">
         <div class="max-w-6xl mx-auto px-4 py-20 text-center">
             <h2 class="text-4xl md:text-5xl font-bold mb-4">
-                Jelajahi Wisata<br class="md:hidden"> Kabupaten Tanah Bumbu
+                Jelajahi Destinasi<br class="md:hidden"> Kabupaten Tanah Bumbu
             </h2>
             <p class="text-emerald-100 text-lg max-w-2xl mx-auto mb-8">
                 Temukan destinasi wisata alam, religi & budaya, serta buatan
@@ -50,11 +50,11 @@
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
             <div class="bg-white rounded-xl shadow-lg p-6 text-center">
                 <p class="text-4xl font-bold text-emerald-700">{{ $totalWisata }}</p>
-                <p class="text-sm text-gray-500 mt-1">Destinasi Wisata</p>
+                <p class="text-sm text-gray-500 mt-1">Destinasi & Layanan</p>
             </div>
             <div class="bg-white rounded-xl shadow-lg p-6 text-center">
                 <p class="text-4xl font-bold text-emerald-700">{{ $totalKategori }}</p>
-                <p class="text-sm text-gray-500 mt-1">Kategori Wisata</p>
+                <p class="text-sm text-gray-500 mt-1">Kategori Destinasi</p>
             </div>
             <div class="bg-white rounded-xl shadow-lg p-6 text-center">
                 <p class="text-4xl font-bold text-emerald-700">1</p>
@@ -66,8 +66,8 @@
     {{-- ============ KATEGORI ============ --}}
     <section id="kategori" class="max-w-6xl mx-auto px-4 py-16">
         <div class="text-center mb-10">
-            <h3 class="text-2xl font-bold text-gray-800">Kategori Wisata</h3>
-            <p class="text-gray-500 mt-1">Wisata Tanah Bumbu terbagi dalam beberapa kategori</p>
+            <h3 class="text-2xl font-bold text-gray-800">Kategori Destinasi</h3>
+            <p class="text-gray-500 mt-1">Destinasi Tanah Bumbu terbagi dalam beberapa kategori</p>
         </div>
 
         <div class="flex flex-wrap justify-center gap-6">

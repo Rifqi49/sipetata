@@ -1,10 +1,10 @@
 @extends('layouts.admin')
 
-@section('title', 'Data Wisata')
+@section('title', 'Data Destinasi')
 @section('actions')
     <a href="{{ route('admin.wisata.create') }}"
        class="bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-2 rounded shadow">
-        + Tambah Wisata
+        + Tambah Destinasi
     </a>
 @endsection
 

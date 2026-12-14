@@ -29,7 +29,7 @@
                 <a href="{{ route('admin.wisata.index') }}"
                    class="block px-3 py-2 rounded hover:bg-emerald-700
                           {{ request()->routeIs('admin.wisata.*') ? 'bg-emerald-700' : '' }}">
-                    Data Wisata
+                    Data Destinasi
                 </a>
                 @if(in_array(auth()->user()->role, ['superadmin', 'admin'], true))
                     <a href="{{ route('admin.kategori.index') }}"
