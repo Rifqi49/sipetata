@@ -19,12 +19,11 @@ return new class extends Migration
         });
 
         DB::table('kategori')->insert([
-            ['id' => 1, 'nama_kategori' => 'Alam',             'warna_marker' => '#27ae60', 'created_at' => now(), 'updated_at' => now()],
-            ['id' => 2, 'nama_kategori' => 'Religi & Budaya',  'warna_marker' => '#8e44ad', 'created_at' => now(), 'updated_at' => now()],
-            ['id' => 3, 'nama_kategori' => 'Buatan',           'warna_marker' => '#e67e22', 'created_at' => now(), 'updated_at' => now()],
+            ['nama_kategori' => 'Wisata Alam',    'warna_marker' => '#27ae60', 'created_at' => now(), 'updated_at' => now()],
+            ['nama_kategori' => 'Wisata Religi & Budaya', 'warna_marker' => '#8e44ad', 'created_at' => now(), 'updated_at' => now()],
+            ['nama_kategori' => 'Wisata Buatan',  'warna_marker' => '#e67e22', 'created_at' => now(), 'updated_at' => now()],
         ]);
     }
-
     public function down(): void
     {
         Schema::dropIfExists('kategori');

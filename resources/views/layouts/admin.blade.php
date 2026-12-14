@@ -35,7 +35,7 @@
                     <a href="{{ route('admin.kategori.index') }}"
                        class="block px-3 py-2 rounded hover:bg-emerald-700
                               {{ request()->routeIs('admin.kategori.*') ? 'bg-emerald-700' : '' }}">
-                        Kategori Wisata
+                        Kategori Destinasi
                     </a>
                 @endif
                 <a href="{{ route('admin.peta') }}"
